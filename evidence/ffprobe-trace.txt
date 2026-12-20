@@ -1,0 +1,2502 @@
+ffprobe version 9.0.2-6+b1 Copyright (c) 2007-2026 the FFmpeg developers
+  built with gcc 16 (Debian 16.2.0-4)
+  configuration: --prefix=/usr --extra-version=6+b1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared
+  libavutil      61.  1.102 / 61.  1.102
+  libavcodec     63.  1.102 / 63.  1.102
+  libavformat    63.  1.102 / 63.  1.102
+  libavdevice    63.  1.102 / 63.  1.102
+  libavfilter    12.  1.102 / 12.  1.102
+  libswscale     10.  1.102 / 10.  1.102
+  libswresample   7.  1.102 /  7.  1.102
+Probing rtsp score:100 size:0
+[tcp @ 0x5591505d5580] No default whitelist set
+[tcp @ 0x5591505d5580] Original list of addresses:
+[tcp @ 0x5591505d5580] Address <CAMERA_IP> port 554
+[tcp @ 0x5591505d5580] Interleaved list of addresses:
+[tcp @ 0x5591505d5580] Address <CAMERA_IP> port 554
+[tcp @ 0x5591505d5580] Starting connection attempt to <CAMERA_IP> port 554
+[tcp @ 0x5591505d5580] Successfully connected to <CAMERA_IP> port 554
+[rtsp @ 0x5591505d4ec0] Sending:
+OPTIONS rtsp://<CAMERA_IP>:554/ RTSP/1.0
+CSeq: 1
+User-Agent: Lavf63.1.102
+
+--
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4f [O]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4b [K]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='RTSP/1.0 200 OK'
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=71 [q]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='CSeq: 1'
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=47 [G]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4d [M]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Date: Sun, 20 Dec 2026 04:19:11 GMT'
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=62 [b]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6c [l]
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4f [O]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=49 [I]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4f [O]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4e [N]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=49 [I]
+[rtsp @ 0x5591505d4ec0] ret=1 c=42 [B]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=5f [_]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=41 [A]
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=41 [A]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4d [M]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=47 [G]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=5f [_]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=41 [A]
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=41 [A]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4d [M]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=55 [U]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=41 [A]
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4f [O]
+[rtsp @ 0x5591505d4ec0] ret=1 c=57 [W]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4e [N]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4c [L]
+[rtsp @ 0x5591505d4ec0] ret=1 c=41 [A]
+[rtsp @ 0x5591505d4ec0] ret=1 c=59 [Y]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=41 [A]
+[rtsp @ 0x5591505d4ec0] ret=1 c=55 [U]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=45 [E]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Public: OPTIONS, DESCRIBE, SET_PARAMETER,GET_PARAMETER, SETUP, TEARDOWN, PLAY, PAUSE'
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line=''
+[rtsp @ 0x5591505d4ec0] Sending:
+DESCRIBE rtsp://<CAMERA_IP>:554/ RTSP/1.0
+Accept: application/sdp
+CSeq: 2
+User-Agent: Lavf63.1.102
+
+--
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4f [O]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4b [K]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='RTSP/1.0 200 OK'
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=71 [q]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='CSeq: 2'
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=76 [v]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=48 [H]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=67 [g]
+[rtsp @ 0x5591505d4ec0] ret=1 c=48 [H]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Server: HuangHe/1.0.0'
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=47 [G]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4d [M]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Date: Sun, 20 Dec 2026 04:19:11 GMT'
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2d [-]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=79 [y]
+[rtsp @ 0x5591505d4ec0] ret=1 c=70 [p]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=70 [p]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=6c [l]
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=64 [d]
+[rtsp @ 0x5591505d4ec0] ret=1 c=70 [p]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Content-Type: application/sdp'
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2d [-]
+[rtsp @ 0x5591505d4ec0] ret=1 c=42 [B]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=70 [p]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Content-Base: rtsp://<CAMERA_IP>/'
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=37 [7]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=37 [7]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Session: 5357840839969730592'
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2d [-]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4c [L]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=67 [g]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=68 [h]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Content-Length: 499'
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line=''
+[rtsp @ 0x5591505d4ec0] SDP:
+v=0
+o=- 3433055887 1797740351021752 IN IP4 <CAMERA_IP>
+s=
+c=IN IP4 0.0.0.0
+t=0 0
+m=video 0 RTP/AVP 96
+b=AS:70
+a=control:trackID=1
+a=rtpmap:96 H264/90000
+a=fmtp:96 profile-level-id=4d0033;packetization-mode=1;sprop-parameter-sets=J00AM+dAPAET8s1AQEB8AAADAAQAAAMAeM1ABhqAAkn3//AoAAAAAA==,KO48gAAAAAA=
+m=audio 0 RTP/AVP 97
+b=AS:48
+a=control:trackID=2
+a=rtpmap:97 MPEG4-GENERIC/8000/1
+a=fmtp:97 ;profile-level-id=1;mode=AAC-hbr;sizelength=13;indexlength=3;indexdeltalength=3;config=1588
+
+[rtsp @ 0x5591505d4ec0] sdp: v='0'
+[rtsp @ 0x5591505d4ec0] sdp: o='- 3433055887 1797740351021752 IN IP4 <CAMERA_IP>'
+[rtsp @ 0x5591505d4ec0] sdp: s=''
+[rtsp @ 0x5591505d4ec0] sdp: c='IN IP4 0.0.0.0'
+[rtsp @ 0x5591505d4ec0] sdp: t='0 0'
+[rtsp @ 0x5591505d4ec0] sdp: m='video 0 RTP/AVP 96'
+[rtsp @ 0x5591505d4ec0] sdp: b='AS:70'
+[rtsp @ 0x5591505d4ec0] sdp: a='control:trackID=1'
+[rtsp @ 0x5591505d4ec0] sdp: a='rtpmap:96 H264/90000'
+[rtsp @ 0x5591505d4ec0] video codec set to: h264
+[rtsp @ 0x5591505d4ec0] sdp: a='fmtp:96 profile-level-id=4d0033;packetization-mode=1;sprop-parameter-sets=J00AM+dAPAET8s1AQEB8AAADAAQAAAMAeM1ABhqAAkn3//AoAAAAAA==,KO48gAAAAAA='
+[rtsp @ 0x5591505d4ec0] RTP Profile IDC: 4d Profile IOP: 0 Level: 33
+[rtsp @ 0x5591505d4ec0] RTP Packetization Mode: 1
+[rtsp @ 0x5591505d4ec0] Extradata set to 0x5591505de420 (size: 56)
+[rtsp @ 0x5591505d4ec0] sdp: m='audio 0 RTP/AVP 97'
+[rtsp @ 0x5591505d4ec0] sdp: b='AS:48'
+[rtsp @ 0x5591505d4ec0] sdp: a='control:trackID=2'
+[rtsp @ 0x5591505d4ec0] sdp: a='rtpmap:97 MPEG4-GENERIC/8000/1'
+[rtsp @ 0x5591505d4ec0] audio codec set to: aac
+[rtsp @ 0x5591505d4ec0] audio samplerate set to: 8000
+[rtsp @ 0x5591505d4ec0] audio channels set to: 1
+[rtsp @ 0x5591505d4ec0] sdp: a='fmtp:97 ;profile-level-id=1;mode=AAC-hbr;sizelength=13;indexlength=3;indexdeltalength=3;config=1588'
+[rtsp @ 0x5591505d4ec0] Sending:
+SETUP rtsp://<CAMERA_IP>/trackID=1 RTSP/1.0
+Transport: RTP/AVP/TCP;unicast;interleaved=0-1
+CSeq: 3
+User-Agent: Lavf63.1.102
+Session: 5357840839969730592
+
+--
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4f [O]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4b [K]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='RTSP/1.0 200 OK'
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=71 [q]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='CSeq: 3'
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=76 [v]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=48 [H]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=67 [g]
+[rtsp @ 0x5591505d4ec0] ret=1 c=48 [H]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Server: HuangHe/1.0.0'
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=47 [G]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4d [M]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Date: Sun, 20 Dec 2026 04:19:11 GMT'
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=37 [7]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=37 [7]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Session: 5357840839969730592'
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=70 [p]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=41 [A]
+[rtsp @ 0x5591505d4ec0] ret=1 c=56 [V]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3b [;]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3b [;]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3b [;]
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6c [l]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=76 [v]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=64 [d]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2d [-]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3b [;]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=37 [7]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=62 [b]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Transport: RTP/AVP/TCP;unicast;source=<CAMERA_IP>;interleaved=0-1;ssrc=27aeebce'
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line=''
+[rtsp @ 0x5591505d4ec0] setting jitter buffer size to 0
+[rtsp @ 0x5591505d4ec0] Sending:
+SETUP rtsp://<CAMERA_IP>/trackID=2 RTSP/1.0
+Transport: RTP/AVP/TCP;unicast;interleaved=2-3
+CSeq: 4
+User-Agent: Lavf63.1.102
+Session: 5357840839969730592
+
+--
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4f [O]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4b [K]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='RTSP/1.0 200 OK'
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=71 [q]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='CSeq: 4'
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=76 [v]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=48 [H]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=67 [g]
+[rtsp @ 0x5591505d4ec0] ret=1 c=48 [H]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Server: HuangHe/1.0.0'
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=47 [G]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4d [M]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Date: Sun, 20 Dec 2026 04:19:11 GMT'
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=37 [7]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=37 [7]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Session: 5357840839969730592'
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=70 [p]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=41 [A]
+[rtsp @ 0x5591505d4ec0] ret=1 c=56 [V]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3b [;]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3b [;]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3b [;]
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6c [l]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=76 [v]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=64 [d]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2d [-]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3b [;]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=62 [b]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Transport: RTP/AVP/TCP;unicast;source=<CAMERA_IP>;interleaved=2-3;ssrc=39aa1ecb'
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line=''
+[rtsp @ 0x5591505d4ec0] setting jitter buffer size to 0
+[rtsp @ 0x5591505d4ec0] hello state=0
+[rtsp @ 0x5591505d4ec0] Sending:
+PLAY rtsp://<CAMERA_IP>/ RTSP/1.0
+Range: npt=0.000-
+CSeq: 5
+User-Agent: Lavf63.1.102
+Session: 5357840839969730592
+
+--
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4f [O]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4b [K]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='RTSP/1.0 200 OK'
+[rtsp @ 0x5591505d4ec0] ret=1 c=43 [C]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=71 [q]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='CSeq: 5'
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=76 [v]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=48 [H]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=67 [g]
+[rtsp @ 0x5591505d4ec0] ret=1 c=48 [H]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Server: HuangHe/1.0.0'
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=47 [G]
+[rtsp @ 0x5591505d4ec0] ret=1 c=4d [M]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Date: Sun, 20 Dec 2026 04:19:11 GMT'
+[rtsp @ 0x5591505d4ec0] ret=1 c=53 [S]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=37 [7]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=34 [4]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=37 [7]
+[rtsp @ 0x5591505d4ec0] ret=1 c=33 [3]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=35 [5]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='Session: 5357840839969730592'
+[rtsp @ 0x5591505d4ec0] ret=1 c=52 [R]
+[rtsp @ 0x5591505d4ec0] ret=1 c=54 [T]
+[rtsp @ 0x5591505d4ec0] ret=1 c=50 [P]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2d [-]
+[rtsp @ 0x5591505d4ec0] ret=1 c=49 [I]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6e [n]
+[rtsp @ 0x5591505d4ec0] ret=1 c=66 [f]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6f [o]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=20 [ ]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6c [l]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=70 [p]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6b [k]
+[rtsp @ 0x5591505d4ec0] ret=1 c=49 [I]
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2c [,]
+[rtsp @ 0x5591505d4ec0] ret=1 c=75 [u]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6c [l]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=73 [s]
+[rtsp @ 0x5591505d4ec0] ret=1 c=70 [p]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3a [:]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=39 [9]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=31 [1]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2e [.]
+[rtsp @ 0x5591505d4ec0] ret=1 c=38 [8]
+[rtsp @ 0x5591505d4ec0] ret=1 c=36 [6]
+[rtsp @ 0x5591505d4ec0] ret=1 c=2f [/]
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=61 [a]
+[rtsp @ 0x5591505d4ec0] ret=1 c=63 [c]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6b [k]
+[rtsp @ 0x5591505d4ec0] ret=1 c=49 [I]
+[rtsp @ 0x5591505d4ec0] ret=1 c=44 [D]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=32 [2]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3b [;]
+[rtsp @ 0x5591505d4ec0] ret=1 c=72 [r]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=70 [p]
+[rtsp @ 0x5591505d4ec0] ret=1 c=74 [t]
+[rtsp @ 0x5591505d4ec0] ret=1 c=69 [i]
+[rtsp @ 0x5591505d4ec0] ret=1 c=6d [m]
+[rtsp @ 0x5591505d4ec0] ret=1 c=65 [e]
+[rtsp @ 0x5591505d4ec0] ret=1 c=3d [=]
+[rtsp @ 0x5591505d4ec0] ret=1 c=30 [0]
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line='RTP-Info: url=rtsp://<CAMERA_IP>//trackID=1,url=rtsp://<CAMERA_IP>//trackID=2;rtptime=0'
+[rtsp @ 0x5591505d4ec0] ret=1 c=0d []
+[rtsp @ 0x5591505d4ec0] ret=1 c=0a [
+]
+[rtsp @ 0x5591505d4ec0] line=''
+[h264 @ 0x5591505ddec0] nal_unit_type: 7(SPS), nal_ref_idc: 1
+[h264 @ 0x5591505ddec0] nal_unit_type: 8(PPS), nal_ref_idc: 1
+[h264 @ 0x5591505ddec0] Decoding VUI
+For transform of length 64, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 32, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 2 matches:
+    1: fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 512
+    2: fft32_asm_float_avx - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 480
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 64, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 64, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 32, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 2 matches:
+    1: fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 512
+    2: fft32_asm_float_avx - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 480
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 64, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 96, inverse, mdct_float, flags: [aligned, out_of_place], found 4 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    3: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    4: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 16, inverse, fft_float, flags: [aligned, inplace, preshuf], found 4 matches:
+    1: fft16_ns_float_fma3 - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 512
+    2: fft16_ns_float_avx - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 480
+    3: fft_pfa_ns_float_c - type: fft_float, len: [6, ∞], factors[2]: [7, 5, 3, 2, any], flags: [unaligned, inplace, out_of_place, preshuf], prio: 112
+    4: fft16_ns_float_c - type: fft_float, len: 16, factor: 2, flags: [unaligned, inplace, out_of_place, preshuf], prio: 96
+Transform tree:
+    mdct_pfa_3xM_inv_float_c - type: mdct_float, len: 96, factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only]
+        fft16_ns_float_fma3 - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf]
+For transform of length 120, inverse, mdct_float, flags: [aligned, out_of_place], found 6 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_15xM_inv_float_c - type: mdct_float, len: [30, ∞], factors[2]: [15, any], flags: [unaligned, out_of_place, inv_only], prio: 304
+    3: mdct_pfa_5xM_inv_float_c - type: mdct_float, len: [10, ∞], factors[2]: [5, any], flags: [unaligned, out_of_place, inv_only], prio: 144
+    4: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    5: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    6: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 60, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 1 matches:
+    1: fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: [60, ∞], factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 655
+For transform of length 4, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 1 matches:
+    1: fft4_fwd_asm_float_sse2 - type: fft_float, len: 4, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 352
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 120, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: 60, factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+            fft4_fwd_asm_float_sse2 - type: fft_float, len: 4, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 128, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 64, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 3 matches:
+    1: fft_sr_asm_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 448
+    2: fft_sr_asm_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 447
+    3: fft_sr_asm_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 416
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 128, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_sr_asm_float_fma3 - type: fft_float, len: 64, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 480, inverse, mdct_float, flags: [aligned, out_of_place], found 6 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_15xM_inv_float_c - type: mdct_float, len: [30, ∞], factors[2]: [15, any], flags: [unaligned, out_of_place, inv_only], prio: 304
+    3: mdct_pfa_5xM_inv_float_c - type: mdct_float, len: [10, ∞], factors[2]: [5, any], flags: [unaligned, out_of_place, inv_only], prio: 144
+    4: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    5: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    6: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 240, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 1 matches:
+    1: fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: [60, ∞], factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 655
+For transform of length 16, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 2 matches:
+    1: fft16_asm_float_fma3 - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 512
+    2: fft16_asm_float_avx - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 480
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 480, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: 240, factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+            fft16_asm_float_fma3 - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 512, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 256, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 3 matches:
+    1: fft_sr_asm_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 448
+    2: fft_sr_asm_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 447
+    3: fft_sr_asm_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 416
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 512, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_sr_asm_float_fma3 - type: fft_float, len: 256, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 768, inverse, mdct_float, flags: [aligned, out_of_place], found 4 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    3: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    4: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 128, inverse, fft_float, flags: [aligned, inplace, preshuf], found 5 matches:
+    1: fft_sr_ns_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 448
+    2: fft_sr_ns_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 447
+    3: fft_sr_ns_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 416
+    4: fft_pfa_ns_float_c - type: fft_float, len: [6, ∞], factors[2]: [7, 5, 3, 2, any], flags: [unaligned, inplace, out_of_place, preshuf], prio: 112
+    5: fft128_ns_float_c - type: fft_float, len: 128, factor: 2, flags: [unaligned, inplace, out_of_place, preshuf], prio: 96
+Transform tree:
+    mdct_pfa_3xM_inv_float_c - type: mdct_float, len: 768, factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only]
+        fft_sr_ns_float_fma3 - type: fft_float, len: 128, factor: 2, flags: [aligned, inplace, out_of_place, preshuf]
+For transform of length 960, inverse, mdct_float, flags: [aligned, out_of_place], found 6 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_15xM_inv_float_c - type: mdct_float, len: [30, ∞], factors[2]: [15, any], flags: [unaligned, out_of_place, inv_only], prio: 304
+    3: mdct_pfa_5xM_inv_float_c - type: mdct_float, len: [10, ∞], factors[2]: [5, any], flags: [unaligned, out_of_place, inv_only], prio: 144
+    4: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    5: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    6: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 480, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 1 matches:
+    1: fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: [60, ∞], factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 655
+For transform of length 32, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 2 matches:
+    1: fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 512
+    2: fft32_asm_float_avx - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 480
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 960, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: 480, factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+            fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 1024, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 512, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 3 matches:
+    1: fft_sr_asm_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 448
+    2: fft_sr_asm_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 447
+    3: fft_sr_asm_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 416
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 1024, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_sr_asm_float_fma3 - type: fft_float, len: 512, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 1024, forward, mdct_float, flags: [aligned, out_of_place], found 2 matches:
+    1: mdct_fwd_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, fwd_only], prio: 96
+    2: mdct_naive_fwd_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, fwd_only], prio: -130976
+For transform of length 512, forward, fft_float, flags: [aligned, inplace, preshuf], found 5 matches:
+    1: fft_sr_ns_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 448
+    2: fft_sr_ns_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 447
+    3: fft_sr_ns_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 416
+    4: fft_pfa_ns_float_c - type: fft_float, len: [6, ∞], factors[2]: [7, 5, 3, 2, any], flags: [unaligned, inplace, out_of_place, preshuf], prio: 112
+    5: fft512_ns_float_c - type: fft_float, len: 512, factor: 2, flags: [unaligned, inplace, out_of_place, preshuf], prio: 96
+Transform tree:
+    mdct_fwd_float_c - type: mdct_float, len: 1024, factors[2]: [2, any], flags: [unaligned, out_of_place, fwd_only]
+        fft_sr_ns_float_fma3 - type: fft_float, len: 512, factor: 2, flags: [aligned, inplace, out_of_place, preshuf]
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=48
+[h264 @ 0x5591505ddec0] nal_unit_type: 7(SPS), nal_ref_idc: 1
+[h264 @ 0x5591505ddec0] nal_unit_type: 8(PPS), nal_ref_idc: 1
+[h264 @ 0x5591505ddec0] Decoding VUI
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=16
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=680
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=1 len=44
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=3 len=44
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=396
+[h264 @ 0x5591505ddec0] Decoding VUI
+[h264 @ 0x5591505ddec0] nal_unit_type: 7(SPS), nal_ref_idc: 1
+[h264 @ 0x5591505ddec0] nal_unit_type: 8(PPS), nal_ref_idc: 1
+[h264 @ 0x5591505ddec0] nal_unit_type: 5(IDR), nal_ref_idc: 1
+[h264 @ 0x5591505ddec0] Decoding VUI
+[h264 @ 0x5591505ddec0] Format yuv420p chosen by get_format().
+[h264 @ 0x5591505ddec0] Reinit context to 1920x1088, pix_fmt: yuv420p
+[h264 @ 0x5591505ddec0] bytestream overread -7
+[h264 @ 0x5591505ddec0] error while decoding MB 115 67, bytestream -7
+[h264 @ 0x5591505ddec0] concealing 54 DC, 54 AC, 54 MV errors in I frame
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=356
+[h264 @ 0x5591505ddec0] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 1
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=411
+[h264 @ 0x5591505ddec0] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 1
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=422
+[h264 @ 0x5591505ddec0] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 1
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=508
+[h264 @ 0x5591505ddec0] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 1
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=372
+[h264 @ 0x5591505ddec0] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 1
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=587
+[h264 @ 0x5591505ddec0] nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 1
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=297
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=304
+[rtsp @ 0x5591505d4ec0] first_dts 42030 not matching first dts NOPTS (pts NOPTS, duration 6000) in the queue
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=359
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=481
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=358
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=291
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=486
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=48
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=16
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1456
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=778
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=438
+[h264 @ 0x5591505ddec0] Decoding VUI
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=654
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=704
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=667
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=913
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=785
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=713
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=890
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=999
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=794
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=689
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=961
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=2 len=777
+[rtsp @ 0x5591505d4ec0] tcp_read_packet:
+[rtsp @ 0x5591505d4ec0] ret=1 c=24 [$]
+[rtsp @ 0x5591505d4ec0] id=0 len=1061
+[rtsp @ 0x5591505d4ec0] All info found
+[rtsp @ 0x5591505d4ec0] rfps: 14.666667 0.016397
+[rtsp @ 0x5591505d4ec0] rfps: 14.750000 0.009223
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 14.833333 0.004102
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 14.916667 0.001033
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 15.000000 0.000016
+[rtsp @ 0x5591505d4ec0] rfps: 15.083333 0.001052
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 15.166667 0.004141
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 15.250000 0.009282
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 15.333333 0.016476
+[rtsp @ 0x5591505d4ec0] rfps: 29.666667 0.016406
+[rtsp @ 0x5591505d4ec0] rfps: 29.750000 0.009242
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 29.833333 0.004130
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 29.916667 0.001071
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 30.000000 0.000065
+[rtsp @ 0x5591505d4ec0] rfps: 45.000000 0.000146
+[rtsp @ 0x5591505d4ec0] rfps: 60.000000 0.000259
+[rtsp @ 0x5591505d4ec0] rfps: 120.000000 0.001036
+[rtsp @ 0x5591505d4ec0] rfps: 240.000000 0.004144
+[rtsp @ 0x5591505d4ec0] rfps: 29.970030 0.000190
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 59.940060 0.000761
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] rfps: 14.985015 0.000048
+    Last message repeated 1 times
+[rtsp @ 0x5591505d4ec0] stream 0: start_time: 0.067 duration: NOPTS
+[rtsp @ 0x5591505d4ec0] stream 1: start_time: 0 duration: NOPTS
+[rtsp @ 0x5591505d4ec0] format: start_time: 0 duration: NOPTS (estimate from bit rate) bitrate=0 kb/s
+Input #0, rtsp, from 'rtsp://<CAMERA_IP>:554/':
+  Metadata:
+    title           : 
+  Duration: N/A, start: 0.000000, bitrate: N/A
+  Stream #0:0, 28, 1/90000: Video: h264 (Main), 1 reference frame, yuv420p(tv, bt709, progressive, left), 1920x1080, 0/1, 15 fps, 15 tbr, 90k tbn, start 0.067000
+  Stream #0:1, 17, 1/8000: Audio: aac (LC), 8000 Hz, mono, fltp
+[h264 @ 0x5591505dfb80] nal_unit_type: 7(SPS), nal_ref_idc: 1
+[h264 @ 0x5591505dfb80] nal_unit_type: 8(PPS), nal_ref_idc: 1
+[h264 @ 0x5591505dfb80] Decoding VUI
+For transform of length 64, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 32, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 2 matches:
+    1: fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 512
+    2: fft32_asm_float_avx - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 480
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 64, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 64, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 32, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 2 matches:
+    1: fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 512
+    2: fft32_asm_float_avx - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 480
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 64, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 96, inverse, mdct_float, flags: [aligned, out_of_place], found 4 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    3: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    4: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 16, inverse, fft_float, flags: [aligned, inplace, preshuf], found 4 matches:
+    1: fft16_ns_float_fma3 - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 512
+    2: fft16_ns_float_avx - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 480
+    3: fft_pfa_ns_float_c - type: fft_float, len: [6, ∞], factors[2]: [7, 5, 3, 2, any], flags: [unaligned, inplace, out_of_place, preshuf], prio: 112
+    4: fft16_ns_float_c - type: fft_float, len: 16, factor: 2, flags: [unaligned, inplace, out_of_place, preshuf], prio: 96
+Transform tree:
+    mdct_pfa_3xM_inv_float_c - type: mdct_float, len: 96, factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only]
+        fft16_ns_float_fma3 - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf]
+For transform of length 120, inverse, mdct_float, flags: [aligned, out_of_place], found 6 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_15xM_inv_float_c - type: mdct_float, len: [30, ∞], factors[2]: [15, any], flags: [unaligned, out_of_place, inv_only], prio: 304
+    3: mdct_pfa_5xM_inv_float_c - type: mdct_float, len: [10, ∞], factors[2]: [5, any], flags: [unaligned, out_of_place, inv_only], prio: 144
+    4: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    5: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    6: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 60, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 1 matches:
+    1: fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: [60, ∞], factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 655
+For transform of length 4, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 1 matches:
+    1: fft4_fwd_asm_float_sse2 - type: fft_float, len: 4, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 352
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 120, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: 60, factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+            fft4_fwd_asm_float_sse2 - type: fft_float, len: 4, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 128, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 64, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 3 matches:
+    1: fft_sr_asm_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 448
+    2: fft_sr_asm_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 447
+    3: fft_sr_asm_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 416
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 128, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_sr_asm_float_fma3 - type: fft_float, len: 64, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 480, inverse, mdct_float, flags: [aligned, out_of_place], found 6 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_15xM_inv_float_c - type: mdct_float, len: [30, ∞], factors[2]: [15, any], flags: [unaligned, out_of_place, inv_only], prio: 304
+    3: mdct_pfa_5xM_inv_float_c - type: mdct_float, len: [10, ∞], factors[2]: [5, any], flags: [unaligned, out_of_place, inv_only], prio: 144
+    4: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    5: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    6: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 240, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 1 matches:
+    1: fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: [60, ∞], factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 655
+For transform of length 16, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 2 matches:
+    1: fft16_asm_float_fma3 - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 512
+    2: fft16_asm_float_avx - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 480
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 480, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: 240, factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+            fft16_asm_float_fma3 - type: fft_float, len: 16, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 512, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 256, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 3 matches:
+    1: fft_sr_asm_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 448
+    2: fft_sr_asm_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 447
+    3: fft_sr_asm_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 416
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 512, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_sr_asm_float_fma3 - type: fft_float, len: 256, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 768, inverse, mdct_float, flags: [aligned, out_of_place], found 4 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    3: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    4: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 128, inverse, fft_float, flags: [aligned, inplace, preshuf], found 5 matches:
+    1: fft_sr_ns_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 448
+    2: fft_sr_ns_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 447
+    3: fft_sr_ns_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 416
+    4: fft_pfa_ns_float_c - type: fft_float, len: [6, ∞], factors[2]: [7, 5, 3, 2, any], flags: [unaligned, inplace, out_of_place, preshuf], prio: 112
+    5: fft128_ns_float_c - type: fft_float, len: 128, factor: 2, flags: [unaligned, inplace, out_of_place, preshuf], prio: 96
+Transform tree:
+    mdct_pfa_3xM_inv_float_c - type: mdct_float, len: 768, factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only]
+        fft_sr_ns_float_fma3 - type: fft_float, len: 128, factor: 2, flags: [aligned, inplace, out_of_place, preshuf]
+For transform of length 960, inverse, mdct_float, flags: [aligned, out_of_place], found 6 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_pfa_15xM_inv_float_c - type: mdct_float, len: [30, ∞], factors[2]: [15, any], flags: [unaligned, out_of_place, inv_only], prio: 304
+    3: mdct_pfa_5xM_inv_float_c - type: mdct_float, len: [10, ∞], factors[2]: [5, any], flags: [unaligned, out_of_place, inv_only], prio: 144
+    4: mdct_pfa_3xM_inv_float_c - type: mdct_float, len: [6, ∞], factors[2]: [3, any], flags: [unaligned, out_of_place, inv_only], prio: 112
+    5: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    6: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 480, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 1 matches:
+    1: fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: [60, ∞], factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 655
+For transform of length 32, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 2 matches:
+    1: fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 512
+    2: fft32_asm_float_avx - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 480
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 960, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_pfa_15xM_asm_float_avx2 - type: fft_float, len: 480, factors[2]: [15, 2], flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+            fft32_asm_float_fma3 - type: fft_float, len: 32, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 1024, inverse, mdct_float, flags: [aligned, out_of_place], found 3 matches:
+    1: mdct_inv_float_avx2 - type: mdct_float, len: [16, ∞], factors[2]: [2, any], flags: [aligned, out_of_place, inv_only], prio: 511
+    2: mdct_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: 96
+    3: mdct_naive_inv_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, inv_only], prio: -130976
+For transform of length 512, inverse, fft_float, flags: [aligned, inplace, preshuf, asm_call], found 3 matches:
+    1: fft_sr_asm_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 448
+    2: fft_sr_asm_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 447
+    3: fft_sr_asm_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call], prio: 416
+Transform tree:
+    mdct_inv_float_avx2 - type: mdct_float, len: 1024, factors[2]: [2, any], flags: [aligned, out_of_place, inv_only]
+        fft_sr_asm_float_fma3 - type: fft_float, len: 512, factor: 2, flags: [aligned, inplace, out_of_place, preshuf, asm_call]
+For transform of length 1024, forward, mdct_float, flags: [aligned, out_of_place], found 2 matches:
+    1: mdct_fwd_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, fwd_only], prio: 96
+    2: mdct_naive_fwd_float_c - type: mdct_float, len: [2, ∞], factors[2]: [2, any], flags: [unaligned, out_of_place, fwd_only], prio: -130976
+For transform of length 512, forward, fft_float, flags: [aligned, inplace, preshuf], found 5 matches:
+    1: fft_sr_ns_float_fma3 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 448
+    2: fft_sr_ns_float_avx2 - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 447
+    3: fft_sr_ns_float_avx - type: fft_float, len: [64, 131072], factor: 2, flags: [aligned, inplace, out_of_place, preshuf], prio: 416
+    4: fft_pfa_ns_float_c - type: fft_float, len: [6, ∞], factors[2]: [7, 5, 3, 2, any], flags: [unaligned, inplace, out_of_place, preshuf], prio: 112
+    5: fft512_ns_float_c - type: fft_float, len: 512, factor: 2, flags: [unaligned, inplace, out_of_place, preshuf], prio: 96
+Transform tree:
+    mdct_fwd_float_c - type: mdct_float, len: 1024, factors[2]: [2, any], flags: [unaligned, out_of_place, fwd_only]
+        fft_sr_ns_float_fma3 - type: fft_float, len: 512, factor: 2, flags: [aligned, inplace, out_of_place, preshuf]
+[STREAM]
+index=0
+codec_name=h264
+codec_long_name=H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10
+profile=Main
+codec_type=video
+codec_tag_string=[0][0][0][0]
+codec_tag=0x0000
+mime_codec_string=avc1.4d0033
+width=1920
+height=1080
+coded_width=1920
+coded_height=1080
+has_b_frames=0
+sample_aspect_ratio=N/A
+display_aspect_ratio=N/A
+pix_fmt=yuv420p
+level=51
+color_range=tv
+color_space=bt709
+color_transfer=bt709
+color_primaries=bt709
+chroma_location=left
+field_order=progressive
+is_avc=false
+nal_length_size=0
+id=N/A
+r_frame_rate=15/1
+avg_frame_rate=15/1
+time_base=1/90000
+start_pts=6030
+start_time=0.067000
+duration_ts=N/A
+duration=N/A
+bit_rate=N/A
+max_bit_rate=N/A
+bits_per_raw_sample=8
+nb_frames=N/A
+nb_read_frames=N/A
+nb_read_packets=N/A
+extradata_size=56
+DISPOSITION:default=0
+DISPOSITION:dub=0
+DISPOSITION:original=0
+DISPOSITION:comment=0
+DISPOSITION:lyrics=0
+DISPOSITION:karaoke=0
+DISPOSITION:forced=0
+DISPOSITION:hearing_impaired=0
+DISPOSITION:visual_impaired=0
+DISPOSITION:clean_effects=0
+DISPOSITION:attached_pic=0
+DISPOSITION:timed_thumbnails=0
+DISPOSITION:non_diegetic=0
+DISPOSITION:captions=0
+DISPOSITION:descriptions=0
+DISPOSITION:metadata=0
+DISPOSITION:dependent=0
+DISPOSITION:still_image=0
+DISPOSITION:multilayer=0
+[/STREAM]
+[STREAM]
+index=1
+codec_name=aac
+codec_long_name=AAC (Advanced Audio Coding)
+profile=LC
+codec_type=audio
+codec_tag_string=[0][0][0][0]
+codec_tag=0x0000
+mime_codec_string=mp4a.40.2
+sample_fmt=fltp
+sample_rate=8000
+channels=1
+channel_layout=mono
+bits_per_sample=0
+initial_padding=0
+id=N/A
+r_frame_rate=0/0
+avg_frame_rate=0/0
+time_base=1/8000
+start_pts=0
+start_time=0.000000
+duration_ts=N/A
+duration=N/A
+bit_rate=N/A
+max_bit_rate=N/A
+bits_per_raw_sample=N/A
+nb_frames=N/A
+nb_read_frames=N/A
+nb_read_packets=N/A
+extradata_size=2
+DISPOSITION:default=0
+DISPOSITION:dub=0
+DISPOSITION:original=0
+DISPOSITION:comment=0
+DISPOSITION:lyrics=0
+DISPOSITION:karaoke=0
+DISPOSITION:forced=0
+DISPOSITION:hearing_impaired=0
+DISPOSITION:visual_impaired=0
+DISPOSITION:clean_effects=0
+DISPOSITION:attached_pic=0
+DISPOSITION:timed_thumbnails=0
+DISPOSITION:non_diegetic=0
+DISPOSITION:captions=0
+DISPOSITION:descriptions=0
+DISPOSITION:metadata=0
+DISPOSITION:dependent=0
+DISPOSITION:still_image=0
+DISPOSITION:multilayer=0
+[/STREAM]
+[rtsp @ 0x5591505d4ec0] Sending:
+TEARDOWN rtsp://<CAMERA_IP>/ RTSP/1.0
+CSeq: 6
+User-Agent: Lavf63.1.102
+Session: 5357840839969730592
+
+--
