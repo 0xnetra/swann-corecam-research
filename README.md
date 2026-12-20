@@ -26,12 +26,15 @@ exposure was not assessed.
 - CWE: CWE-306, CWE-200
 - CVSS reference: 6.2 (AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N)
 
+## Full report
+
+See [report/vulnerability-report.md](report/vulnerability-report.md).
 
 ## Repo layout
 
 - `report/` — full writeup
 - `evidence/` — redacted captures (serial, P2P ID, SSID, MACs redacted)
-- `poc/` — reconnect script (and auth-probe script if added)
+- `poc/` — reconnect script (edit `CAMERA` to your camera's LAN IP before running)
 
 ## Redaction
 
