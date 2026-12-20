@@ -1,0 +1,5 @@
+# Private / unredacted material — never commit
+*.pdf
+notes/
+evidence/getDeviceInfo.json
+*.raw.json
